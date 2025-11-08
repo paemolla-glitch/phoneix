@@ -1,0 +1,28 @@
+# Phoenix Bitcoin Puzzle Solver - Dependencies
+
+# Core cryptographic library (preferred - faster)
+coincurve>=18.0.0
+
+# Fallback cryptographic library (if coincurve not available)
+ecdsa>=0.18.0
+
+# Base58 encoding
+base58>=2.1.1
+
+# Alternative: python-bitcoinlib (includes base58 and other utilities)
+# python-bitcoinlib>=0.12.0
+
+# Optional: GPU acceleration (uncomment if using GPU)
+# pyopencl>=2022.1
+# pycuda>=2022.1
+
+# Development and testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0
+flake8>=5.0.0
+mypy>=0.990
+
+# Documentation (optional)
+# sphinx>=5.0.0
+# sphinx-rtd-theme>=1.0.0
